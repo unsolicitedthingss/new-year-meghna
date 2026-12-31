@@ -214,7 +214,7 @@ export default function Letter() {
               </div>
 
               <footer className="sign">
-                With love, for you ♡
+                With Joy, for you ♡
               </footer>
 
               <div className="letter-bottom" aria-hidden="true">
