@@ -1,6 +1,4 @@
-# Dear Meghna 😉
-
-Hello hello hello 👋 Meghna!! 
+# Hello Hello Hello ♌
 
 Yarr dekhte dekhte puraa saal beet gaya aurr sach bolun tohh it was a whole rollercoaster ride chizee aachi bhi hui buri bhi hui, parr ye hi tohh life haii, right ?  Parr kuch bhi boll yaarrr it was so much fun 😉 from January to December... Especially may I still remember may 1st thaa saam ke char sade-char baj rahe thee boree ho rhaa tha naya naya bottled download Kiya thaa 3 hi din hue thee aur koi dhang ka insaan nhi mila tha bottled pe aur you know what actually voo pura ka pura din hi kharab sa beet rhaa thaa mera upar se Garmi ne halat kharab kar rakhi thii vo alag.
 
